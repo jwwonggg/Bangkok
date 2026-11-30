@@ -1,5 +1,5 @@
 // 改了 index.html 之后把版本号 +1，手机才会抓新版
-var CACHE = "bkk-v3";
+var CACHE = "bkk-v4";
 var FILES = [
   "./", "./index.html", "./manifest.webmanifest",
   "./icon-180.png", "./icon-192.png", "./icon-512.png"
