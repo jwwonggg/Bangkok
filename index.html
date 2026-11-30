@@ -356,7 +356,7 @@ footer{padding:40px 0 32px;text-align:center;color:var(--ink-2);font-size:13px;f
         <div class="h-title">曼谷<i>·</i>五日游</div>
         <div class="h-sub">Bangkok 2027 · 2/11 – 2/15 · family trip</div>
         <div class="route" aria-label="路线">
-          <span class="bkk">四面佛</span><em>→</em><span class="trip">大城一日游</span><em>→</em><span class="bkk">大皇宫 · 郑王庙</span><em>→</em><span class="bkk">🎂 爸爸生日</span><em>→</em><span class="bkk">乍都乍</span><em>→</em><span class="bkk">河边夜市</span>
+          <span class="bkk">四面佛</span><em>→</em><span class="trip">水上市场一日游</span><em>→</em><span class="bkk">大皇宫 · 郑王庙</span><em>→</em><span class="bkk">🎂 爸爸生日</span><em>→</em><span class="bkk">乍都乍</span><em>→</em><span class="bkk">河边夜市</span>
         </div>
         <div class="countdown" id="countdown" aria-live="polite">
           <div class="cd"><div class="n" id="cd-d">—</div><div class="l">天</div></div>
@@ -588,7 +588,6 @@ footer{padding:40px 0 32px;text-align:center;color:var(--ink-2);font-size:13px;f
   };
   var M = 'https://www.google.com/maps/search/?api=1&query=';
   function map(q){ return M + encodeURIComponent(q); }
-  var KK_AYU = 'https://www.kkday.com/zh-tw/product/152912-ayutthaya-day-tour-from-bangkok-thailand';
   var KK_FLT = 'https://www.kkday.com/zh-tw/product/152911-floating-market-day-tour-from-bangkok-thailand';
 
   var DAYS = [
@@ -610,20 +609,19 @@ footer{padding:40px 0 32px;text-align:center;color:var(--ink-2);font-size:13px;f
       ]
     },
     {
-      d:'2/12', w:'五', c:'trip', k:'大城一日游',
-      title:'KKday 大城 Ayutthaya 一日游',
-      note:'跟团一天，不用自己找车。主选大城古城；备选水上市场。Jw 在 KKday 订：Jw 自己免费、家人 6 折。2 天前可以免费取消。',
+      d:'2/12', w:'五', c:'trip', k:'水上市场一日游',
+      title:'KKday 美功铁道市场＋丹嫩莎朵水上市场 一日游',
+      note:'跟团一天，不用自己找车。看火车慢慢开过市场、坐长尾船逛水上市场。Jw 在 KKday 订：Jw 自己免费、家人 6 折。2 天前可以免费取消。各站时间是大概，以 KKday 订单为准。',
       items:[
-        {t:'08:00', tr:'walk', must:true, book:true, name:'MBK 的 Donki 前集合', p:'集合时间在 8:00–9:00 之间，确切时间看 KKday 订单。从水门 Grab 到 MBK 约 10–15 分钟（早上可能塞车，提早出门）。', q:'Don Don Donki MBK Center', u:KK_AYU},
-        {t:'09:00', tr:'van', name:'出发去大城', p:'全程约 10 小时。服装：要遮肩膀和膝盖，邦芭茵夏宫不能穿短裤、无袖。带帽子、防晒、水。'},
-        {t:'10:30', tr:'walk', name:'邦芭茵夏宫 Bang Pa-In', p:'泰国皇室的夏宫，花园很漂亮，可以慢慢拍照。', q:'Bang Pa-In Royal Palace'},
-        {t:'12:30', tr:'walk', name:'Talad Kung 午餐（自费）', p:'在古城附近吃午餐，费用自己付，带一点泰铢现金。'},
-        {t:'14:00', tr:'walk', must:true, name:'大城古寺', p:'几座古寺：崖差蒙空寺 Wat Yai Chai Mongkhon、玛哈泰寺（树根里的佛头，拍照要蹲低，头不能比佛头高）、柴瓦塔那兰寺 Wat Chaiwatthanaram。可以租泰服拍照。', q:'Wat Mahathat Ayutthaya'},
-        {t:'18:00', tr:'van', name:'回到曼谷', p:'大约傍晚回到市区，实际时间看塞车。'},
-        {t:'18:30', tr:'walk', must:true, name:'班塔通路 Banthat Thong 晚餐', p:'朱拉隆功大学旁的美食街，约 16:00 开到半夜，18:00–22:00 最多人，建议 17:30 前到（一日游回来如果晚了，就直接从 MBK 过去）。从 BTS 国家体育场站 National Stadium 走 5–10 分钟，或 Grab；离 Siam／MBK 很近。', q:'Banthat Thong Road Bangkok'},
-        {t:'20:30', tr:'walk', name:'泰式按摩（吃完有力气再去）', p:'住处附近做泰式按摩或脚底按摩，走了一天放松一下。太累就直接回住处。'},
-        {split:'备选：水上市场一日游'},
-        {t:'备选', tr:'van', name:'美功铁道市场＋丹嫩莎朵水上市场', p:'一样在 MBK Donki 集合，约 7–9 小时。看火车慢慢开过市场、坐船逛水上市场。周五至周日可以加购安帕瓦萤火虫（晚上回来比较晚）。', u:KK_FLT}
+        {t:'08:00', tr:'walk', must:true, book:true, name:'MBK 的 Donki 前集合', p:'集合时间在 8:00–9:00 之间，确切时间看 KKday 订单。从水门 Grab 到 MBK 约 10–15 分钟（早上可能塞车，提早出门）。', q:'Don Don Donki MBK Center', u:KK_FLT},
+        {t:'09:00', tr:'van', name:'出发', p:'全程约 7–9 小时。带帽子、防晒、水；市场很晒，穿好走的鞋。'},
+        {t:'上午', tr:'boat', must:true, name:'丹嫩莎朵水上市场 Damnoen Saduak', p:'坐长尾船在河道里逛，船上买椰子、芒果糯米饭、船面。买东西前先问价钱，可以讲价。', q:'Damnoen Saduak Floating Market'},
+        {t:'中午', tr:'walk', must:true, name:'美功铁道市场 Maeklong', p:'火车开过来时摊贩把雨棚收起，火车从菜摊中间慢慢开过去。站在导游说的位置，脚不要超过黄线。', q:'Maeklong Railway Market'},
+        {t:'下午', tr:'van', name:'回到曼谷', p:'大约 16:00–17:00 回到市区，实际时间看塞车。'},
+        {t:'17:30', tr:'walk', must:true, name:'班塔通路 Banthat Thong 晚餐', p:'朱拉隆功大学旁的美食街，约 16:00 开到半夜，18:00–22:00 最多人。从 MBK 下车直接过去，Grab 约 5–10 分钟。', q:'Banthat Thong Road Bangkok'},
+        {t:'20:00', tr:'walk', name:'泰式按摩（吃完有力气再去）', p:'住处附近做泰式按摩或脚底按摩，走了一天放松一下。太累就直接回住处。'},
+        {split:'加购选项'},
+        {t:'加购', tr:'boat', name:'安帕瓦萤火虫 Amphawa', p:'周五至周日可以加购，晚上坐船看萤火虫，回到曼谷比较晚（约 21:00 后），这样班塔通路晚餐就改到安帕瓦吃。'}
       ]
     },
     {
@@ -677,12 +675,12 @@ footer{padding:40px 0 32px;text-align:center;color:var(--ink-2);font-size:13px;f
     ['订住宿（已订）', 'Airbnb 水门 INDRA CONDOMINIUM，2/11–2/15，4 人', true],
     ['回复屋主', '抵达时间、退房时间、人数、每人护照号码／国籍／名字／性别（泰国 TM30 规定）', true],
     ['Jw 2/15–2/18 住宿', '家人回去后 Jw 自己住的地方，还没订', true],
-    ['Jw 在 KKday 订一日游', '2/12 大城一日游（备选水上市场）；Jw 免费、家人 6 折；2 天前可以免费取消', true],
+    ['Jw 在 KKday 订一日游', '2/12 美功铁道＋丹嫩莎朵水上市场；Jw 免费、家人 6 折；2 天前可以免费取消', true],
     ['2/13 爸爸生日晚餐订位＋蛋糕', '候选：Supanniga Eating Room（Tha Tien）／Sala Rattanakosin 或 The Deck／唐人街 T&K Seafood；蛋糕自备或请餐厅准备', true],
     ['2/14 情人节晚餐订位', 'ICONSIAM 或 Asiatique 一带的餐厅', true],
     ['买 eSIM／泰国电话卡', '出发前买 eSIM，或到廊曼机场柜台买游客卡'],
     ['下载 Grab', '先绑好卡；4 人＋行李叫 GrabCar XL'],
-    ['带遮膝衣服去寺庙', '大皇宫、卧佛寺、夏宫：遮肩膀、遮膝盖，不能短裤无袖；可带一条薄长裤或纱笼'],
+    ['带遮膝衣服去寺庙', '大皇宫、卧佛寺、郑王庙：遮肩膀、遮膝盖，不能短裤无袖；可带一条薄长裤或纱笼'],
     ['换一点泰铢现金', '路边摊、夜市、渡船都用现金'],
     ['防晒、帽子、水壶', '2 月白天约 33°C；也带小外套，商场冷气很强'],
     ['护照有效期', '入境泰国护照要有 6 个月以上效期']
@@ -707,7 +705,6 @@ footer{padding:40px 0 32px;text-align:center;color:var(--ink-2);font-size:13px;f
 
   var OPTIONS = [
     {area:'一日游', fit:'换一天或换口味', items:[
-      ['水上市场一日游','美功铁道＋丹嫩莎朵 KKday',KK_FLT],
       ['Safari World','野生动物园 适合全家']
     ]},
     {area:'河边', fit:'傍晚', items:[
